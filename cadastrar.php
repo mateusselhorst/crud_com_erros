@@ -10,8 +10,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $res = mysqli_query($conn, $sql);
     if ($res) {
         echo "Usuário cadastrado com sucesso!";
-    } else
+    } else {
         echo "Erro ao cadastrar!";
+    }
+        header("Location: index.php");
 };
 $conn -> close();
 ?>
